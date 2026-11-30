@@ -47,7 +47,7 @@ A running record of everything that shaped my time at Berkeley, big and small.
         <p class="cv-company">Wing Assistant</p>
         <p class="cv-role">Product Management Intern</p>
         <p class="cv-meta">Oct 2026 – Present</p>
-        <p class="cv-desc">Product intern on Central AI, an AI receptionist for clinics.<br>Worked on phone check-in for patients and one-click setup for clinic staff.</p>
+        <p class="cv-desc">Building Central AI, an AI receptionist for clinics.</p>
       </div>
       <div class="cv-logo-box"><img src="/assets/images/cv_logos/wing_logo.png" alt="Wing Assistant"></div>
     </div>
