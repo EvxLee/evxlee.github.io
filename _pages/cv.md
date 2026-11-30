@@ -113,7 +113,7 @@ A running record of everything that shaped my time at Berkeley, big and small.
         <span class="cv-badge comp">Event</span>
         <p class="cv-company">YC Startup School 2026</p>
         <p class="cv-meta">Jul 2026 </p>        
-        <p class="cv-desc">Great event.<br>Got to be in the same "building" as some of the richest people on earth.<br>Forever grateful for the free Claude Max.</p>
+        <p class="cv-desc">Great event.<br>Forever grateful for the free Claude Max.</p>
       </div>
       <div class="cv-logo-box"><img src="/assets/images/cv_logos/YC_logo.svg" alt="YC Startup School 2026"></div>
     </div>
@@ -168,7 +168,7 @@ A running record of everything that shaped my time at Berkeley, big and small.
         <p class="cv-company">UCSF Yang Lab</p>
         <p class="cv-role">Data Science Researcher</p>
         <p class="cv-meta">Advised by Dr. Hanxue Gu · Jul 2026 – Sep 2026</p>
-        <p class="cv-desc">Co-authored <a href="https://arxiv.org/abs/2610.36100" target="_blank" rel="noopener">CohortFlow</a>, an AI agent that helps doctors find patients for clinical trials.<br>Accepted to the NeurIPS 2026 GenAI4Health Workshop, my first paper!</p>
+        <p class="cv-desc">Under Dr. Hanxue Gu, co-authored <a href="https://arxiv.org/abs/2610.36100" target="_blank" rel="noopener">CohortFlow</a>, an AI agent that helps doctors find patients for clinical trials.<br>Accepted to the NeurIPS 2026 GenAI4Health Workshop, my first published paper!</p>
       </div>
       <div class="cv-logo-box"><img src="/assets/images/cv_logos/ucsf_logo.jpg" alt="UCSF"></div>
     </div>
@@ -182,7 +182,7 @@ A running record of everything that shaped my time at Berkeley, big and small.
         <p class="cv-company">UCSF Tech Lab</p>
         <p class="cv-role">Data Science Researcher</p>
         <p class="cv-meta">Advised by Faris Raza · Mar 2026 – Present</p>
-        <p class="cv-desc">Data science research on AI-READI, a nearly 4 TB NIH dataset built for diabetes research.<br>It goes way beyond diabetes: eye scans, heart monitors, smartwatches, home air sensors, surveys, and more.</p>
+        <p class="cv-desc">Data science research on AI-READI, a nearly 4 TB NIH dataset built for diabetes research.<br>It also covers eye scans, heart monitors, smartwatches, home air sensors, surveys, and more.</p>
       </div>
       <div class="cv-logo-box"><img src="/assets/images/cv_logos/ucsf_logo.jpg" alt="UCSF Tech Lab"></div>
     </div>
@@ -196,7 +196,7 @@ A running record of everything that shaped my time at Berkeley, big and small.
         <p class="cv-company">LG NOVA</p>
         <p class="cv-role">Software Engineer Intern</p>
         <p class="cv-meta">Feb 2026 – May 2026</p>
-        <p class="cv-desc">Built Atlas, a chatbot that lets LG's analysts ask questions about their startup portfolio in plain English.</p>
+        <p class="cv-desc">Built a RAG chatbot for LG's analysts to ask questions about their startup portfolio in plain English.</p>
       </div>
       <div class="cv-logo-box"><img src="/assets/images/cv_logos/LGNova_logo.png" alt="LG Nova"></div>
     </div>
@@ -210,7 +210,7 @@ A running record of everything that shaped my time at Berkeley, big and small.
         <p class="cv-company">FactGrid Cuneiform</p>
         <p class="cv-role">NLP Researcher</p>
         <p class="cv-meta">Advised by Dr. Adam Anderson · Jan 2026 – May 2026</p>
-        <p class="cv-desc">Researched AI that fixes typos in scanned ancient Akkadian texts.</p>
+        <p class="cv-desc">Under Dr. Adam Anderson, researched AI that fixes typos in scanned ancient Akkadian texts.</p>
       </div>
       <div class="cv-logo-box"><img src="/assets/images/cv_logos/factgrid_cuneiform_logo.jpeg" alt="FactGrid Cuneiform"></div>
     </div>
@@ -291,7 +291,9 @@ A running record of everything that shaped my time at Berkeley, big and small.
         <p class="cv-company">California High School (San Ramon, CA)</p>
         <p class="cv-role">High School Diploma</p>
         <p class="cv-meta">2021 – 2025</p>
-        <p class="cv-desc">4.5 GPA, 12 APs, 1500 SAT.</p>
+        <p class="cv-desc">GPA: 4.5</p>
+        <p class="cv-desc">12 AP Classes Taken</p>
+        <p class="cv-desc">1500 SAT</p>
       </div>
       <div class="cv-logo-box"><img src="/assets/images/cv_logos/hs_logo.jpeg" alt="California High School"></div>
     </div>
@@ -332,7 +334,7 @@ A running record of everything that shaped my time at Berkeley, big and small.
         <span class="cv-badge comp">Competition</span>
         <p class="cv-company">Samsung Solve For Tomorrow</p>
         <p class="cv-meta">Oct 2023 – Feb 2025</p>
-        <p class="cv-desc">School STEM team.<br>Made state finals two years in a row and won $5,000 for our school.</p>
+        <p class="cv-desc">STEM team member.<br>Made state finals two years in a row and won $5,000 for our school.</p>
       </div>
       <div class="cv-logo-box"><img src="/assets/images/cv_logos/ssft_logo.jpg" alt="Samsung Solve For Tomorrow"></div>
     </div>
@@ -345,7 +347,7 @@ A running record of everything that shaped my time at Berkeley, big and small.
         <span class="cv-badge comp">Competition</span>
         <p class="cv-company">Real World Design Challenge</p>
         <p class="cv-meta">Sep 2023 – Apr 2024</p>
-        <p class="cv-desc">High school engineering team.<br>2nd in state and an honorable mention at nationals.</p>
+        <p class="cv-desc">Engineering team member.<br>2nd in state and an honorable mention at nationals.</p>
       </div>
       <div class="cv-logo-box"><img src="/assets/images/cv_logos/rwdc_logo.jpg" alt="Real World Design Challenge"></div>
     </div>
