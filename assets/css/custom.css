@@ -80,12 +80,6 @@
   margin-bottom: 0;
 }
 
-/* CV page only: close the gap between that last entry and the grey footer. */
-body:has(.cv-timeline) .page__meta,
-body:has(.cv-timeline) .page__footer {
-  margin-top: 0;
-}
-
 .cv-dot {
   position: absolute;
   left: 0;
