@@ -47,7 +47,7 @@ A running record of everything that shaped my time at Berkeley, big and small.
         <p class="cv-company">Wing Assistant</p>
         <p class="cv-role">Product Management Intern</p>
         <p class="cv-meta">Oct 2026 – Present</p>
-        <p class="cv-desc">Product intern on Central AI, an AI receptionist for clinics. Worked on phone check-in for patients and one-click setup for clinic staff.</p>
+        <p class="cv-desc">Product intern on Central AI, an AI receptionist for clinics.<br>Worked on phone check-in for patients and one-click setup for clinic staff.</p>
       </div>
       <div class="cv-logo-box"><img src="/assets/images/cv_logos/wing_logo.png" alt="Wing Assistant"></div>
     </div>
@@ -60,7 +60,7 @@ A running record of everything that shaped my time at Berkeley, big and small.
         <span class="cv-badge comp">Competition</span>
         <p class="cv-company">Cal Hacks 13.0</p>
         <p class="cv-meta">Oct 2026</p>
-        <p class="cv-desc">Built <a href="/projects/">ResQueue</a>, a wildfire rescue app, with a great team on very little sleep. Fell short, but no regrets.</p>
+        <p class="cv-desc">Built <a href="/projects/">ResQueue</a>, a wildfire rescue app, with a great team on very little sleep.<br>Fell short, but no regrets.</p>
       </div>
       <div class="cv-logo-box"><img src="/assets/images/cv_logos/ai_hackathon_logo.jpeg" alt="Cal Hacks 13.0"></div>
     </div>
@@ -74,7 +74,7 @@ A running record of everything that shaped my time at Berkeley, big and small.
         <p class="cv-company">TokenWorks</p>
         <p class="cv-role">Product Management Intern</p>
         <p class="cv-meta">Aug 2026 – Present</p>
-        <p class="cv-desc">Turning my Akkadian OCR research into an AI autocorrect tool scholars can actually use, through Berkeley's Data Discovery program.</p>
+        <p class="cv-desc">Leading product on an AI autocorrect tool for scholars who work with scanned ancient texts.</p>
       </div>
       <div class="cv-logo-box"><img src="/assets/images/cv_logos/factgrid_cuneiform_logo.jpeg" alt="TokenWorks"></div>
     </div>
@@ -87,7 +87,7 @@ A running record of everything that shaped my time at Berkeley, big and small.
         <span class="cv-badge comp">Event</span>
         <p class="cv-company">YC Startup Internship Expo</p>
         <p class="cv-meta">Aug 2026 </p>        
-        <p class="cv-desc">Talked with a lot of cool companies and people. Love the startup scene!</p>
+        <p class="cv-desc">Talked with a lot of cool companies and people.<br>Love the startup scene!</p>
       </div>
       <div class="cv-logo-box"><img src="/assets/images/cv_logos/YC_logo.svg" alt="YC Startup Internship Expo"></div>
     </div>
@@ -100,7 +100,7 @@ A running record of everything that shaped my time at Berkeley, big and small.
         <span class="cv-badge comp">Event</span>
         <p class="cv-company">Internapalooza 2026</p>
         <p class="cv-meta">Jul 2026 </p>        
-        <p class="cv-desc">Cool speaker/networking event. Heard good advice from unicorn founders & Sam Altman.</p>
+        <p class="cv-desc">Cool speaker/networking event.<br>Heard good advice from unicorn founders & Sam Altman.</p>
       </div>
       <div class="cv-logo-box"><img src="/assets/images/cv_logos/interpalooza logo.png" alt="Internapalooza 2026"></div>
     </div>
@@ -113,7 +113,7 @@ A running record of everything that shaped my time at Berkeley, big and small.
         <span class="cv-badge comp">Event</span>
         <p class="cv-company">YC Startup School 2026</p>
         <p class="cv-meta">Jul 2026 </p>        
-        <p class="cv-desc">Great event, thankful for the free Claude Max.</p>
+        <p class="cv-desc">Great event.<br>Got to be in the same "building" as some of the richest people on earth.<br>Forever grateful for the free Claude Max.</p>
       </div>
       <div class="cv-logo-box"><img src="/assets/images/cv_logos/YC_logo.svg" alt="YC Startup School 2026"></div>
     </div>
@@ -127,7 +127,7 @@ A running record of everything that shaped my time at Berkeley, big and small.
         <p class="cv-company">Git Machine</p>
         <p class="cv-role">Forward Deployed Engineer Intern</p>
         <p class="cv-meta">Jun 2026 – Aug 2026</p>
-        <p class="cv-desc">Startup that helps AI teams stop wasting GPU compute. I got on calls with customers and brought what I heard back to the engineers.</p>
+        <p class="cv-desc">Startup that helps AI teams get more out of the GPUs they're paying for.<br>I talked to customers about their pain points and helped turn that into what we built next.</p>
       </div>
       <div class="cv-logo-box"><img src="/assets/images/cv_logos/gitmachine_logo.jpeg" alt="Git Machine"></div>
     </div>
@@ -154,7 +154,7 @@ A running record of everything that shaped my time at Berkeley, big and small.
         <p class="cv-company">Ithildin</p>
         <p class="cv-role">AI/ML Engineer Intern</p>
         <p class="cv-meta">Jun 2026 – Aug 2026</p>
-        <p class="cv-desc">Startup building a deposition tool for lawyers. I worked on the transcription engine.</p>
+        <p class="cv-desc">Startup building a deposition tool for lawyers.<br>I designed and built the prototype transcription engine.</p>
       </div>
       <div class="cv-logo-box"><img src="/assets/images/cv_logos/ithildinlogo.png" alt="Ithildin"></div>
     </div>
@@ -168,7 +168,7 @@ A running record of everything that shaped my time at Berkeley, big and small.
         <p class="cv-company">UCSF Yang Lab</p>
         <p class="cv-role">Data Science Researcher</p>
         <p class="cv-meta">Advised by Dr. Hanxue Gu · Jul 2026 – Sep 2026</p>
-        <p class="cv-desc">Co-authored <a href="https://arxiv.org/abs/2610.36100" target="_blank" rel="noopener">CohortFlow</a>, an AI agent that helps doctors find patients for clinical trials. Got into a NeurIPS 2026 workshop.</p>
+        <p class="cv-desc">Co-authored <a href="https://arxiv.org/abs/2610.36100" target="_blank" rel="noopener">CohortFlow</a>, an AI agent that helps doctors find patients for clinical trials.<br>Accepted to the NeurIPS 2026 GenAI4Health Workshop, my first paper!</p>
       </div>
       <div class="cv-logo-box"><img src="/assets/images/cv_logos/ucsf_logo.jpg" alt="UCSF"></div>
     </div>
@@ -182,7 +182,7 @@ A running record of everything that shaped my time at Berkeley, big and small.
         <p class="cv-company">UCSF Tech Lab</p>
         <p class="cv-role">Data Science Researcher</p>
         <p class="cv-meta">Advised by Faris Raza · Mar 2026 – Present</p>
-        <p class="cv-desc">Data science research on AI-READI, a big diabetes dataset with lots of different data types.</p>
+        <p class="cv-desc">Data science research on AI-READI, a nearly 4 TB NIH dataset built for diabetes research.<br>It goes way beyond diabetes: eye scans, heart monitors, smartwatches, home air sensors, surveys, and more.</p>
       </div>
       <div class="cv-logo-box"><img src="/assets/images/cv_logos/ucsf_logo.jpg" alt="UCSF Tech Lab"></div>
     </div>
@@ -210,7 +210,7 @@ A running record of everything that shaped my time at Berkeley, big and small.
         <p class="cv-company">FactGrid Cuneiform</p>
         <p class="cv-role">NLP Researcher</p>
         <p class="cv-meta">Advised by Dr. Adam Anderson · Jan 2026 – May 2026</p>
-        <p class="cv-desc">Trained an AI model to fix typos in scanned ancient Akkadian texts. This later turned into TokenWorks.</p>
+        <p class="cv-desc">Researched AI that fixes typos in scanned ancient Akkadian texts.</p>
       </div>
       <div class="cv-logo-box"><img src="/assets/images/cv_logos/factgrid_cuneiform_logo.jpeg" alt="FactGrid Cuneiform"></div>
     </div>
@@ -224,7 +224,7 @@ A running record of everything that shaped my time at Berkeley, big and small.
         <p class="cv-company">Ergonosis</p>
         <p class="cv-role">Data Engineer Intern</p>
         <p class="cv-meta">Jan 2026 – Mar 2026</p>
-        <p class="cv-desc">Built the part of the data pipeline that pulls in raw data for analytics.</p>
+        <p class="cv-desc">Startup that helps small businesses organize their messy data so they can actually use AI.<br>I built the piece that pulls in bank transactions and emails so everything lands in one place.</p>
       </div>
       <div class="cv-logo-box"><img src="/assets/images/cv_logos/Ergonosis_logo.jpeg" alt="Ergonosis"></div>
     </div>
@@ -244,7 +244,7 @@ A running record of everything that shaped my time at Berkeley, big and small.
         <p class="cv-company">AgentX – AgentBeats Competition</p>
         <p class="cv-role">Berkeley RDI</p>
         <p class="cv-meta">Dec 2025 – Jan 2026</p>
-        <p class="cv-desc">Placed 2nd in the Finance track with an AI agent that grades other AI agents on data matching. I helped deploy and test it.</p>
+        <p class="cv-desc">Placed 2nd in the Finance track with an AI agent that grades other AI agents on data matching.<br>I helped deploy and test it.</p>
       </div>
       <div class="cv-logo-box"><img src="/assets/images/cv_logos/berkeley_rdi_logo.jpeg" alt="Berkeley RDI"></div>
     </div>
@@ -258,7 +258,7 @@ A running record of everything that shaped my time at Berkeley, big and small.
         <p class="cv-company">FibuVerse</p>
         <p class="cv-role">Machine Learning Engineer</p>
         <p class="cv-meta">Dec 2025 – Feb 2026</p>
-        <p class="cv-desc">Made a fitness chatbot faster at answering people's questions.</p>
+        <p class="cv-desc">Student fitness startup from Berkeley's eHub, building workout analytics and a fitness chatbot.<br>I made the chatbot faster at answering people's questions.</p>
       </div>
       <div class="cv-logo-box"><img src="/assets/images/cv_logos/Fibuverse_logo.jpeg" alt="FibuVerse"></div>
     </div>
@@ -271,7 +271,7 @@ A running record of everything that shaped my time at Berkeley, big and small.
         <span class="cv-badge comp">Competition</span>
         <p class="cv-company">UC Berkeley 7th Annual Datathon for Social Good</p>
         <p class="cv-meta">Nov 2025</p>
-        <p class="cv-desc">Built EquiMatch, a college recommender for underserved students. Placed 3rd of 50+ teams.</p>
+        <p class="cv-desc">Built EquiMatch, a college recommender for underserved students.<br>Placed 3rd of 50+ teams.</p>
       </div>
       <div class="cv-logo-box"><img src="/assets/images/cv_logos/Datathon_logo.png" alt="Datathon for Social Good"></div>
     </div>
@@ -305,7 +305,7 @@ A running record of everything that shaped my time at Berkeley, big and small.
         <p class="cv-company">Aetheras</p>
         <p class="cv-role">Blockchain Research Intern</p>
         <p class="cv-meta">Jun 2025 – Aug 2025 · Taipei, Taiwan</p>
-        <p class="cv-desc">Summer in Taipei researching how blockchain is used in gaming.</p>
+        <p class="cv-desc">Taipei startup building its own blockchain for trading items in video games.<br>I researched the GameFi market and the competition.</p>
       </div>
       <div class="cv-logo-box"><img src="/assets/images/cv_logos/aetheras_logo.jpeg" alt="Aetheras"></div>
     </div>
@@ -332,7 +332,7 @@ A running record of everything that shaped my time at Berkeley, big and small.
         <span class="cv-badge comp">Competition</span>
         <p class="cv-company">Samsung Solve For Tomorrow</p>
         <p class="cv-meta">Oct 2023 – Feb 2025</p>
-        <p class="cv-desc">School STEM team. Made state finals two years in a row and won $5,000 for our school.</p>
+        <p class="cv-desc">School STEM team.<br>Made state finals two years in a row and won $5,000 for our school.</p>
       </div>
       <div class="cv-logo-box"><img src="/assets/images/cv_logos/ssft_logo.jpg" alt="Samsung Solve For Tomorrow"></div>
     </div>
@@ -345,7 +345,7 @@ A running record of everything that shaped my time at Berkeley, big and small.
         <span class="cv-badge comp">Competition</span>
         <p class="cv-company">Real World Design Challenge</p>
         <p class="cv-meta">Sep 2023 – Apr 2024</p>
-        <p class="cv-desc">High school engineering team. 2nd in state and an honorable mention at nationals.</p>
+        <p class="cv-desc">High school engineering team.<br>2nd in state and an honorable mention at nationals.</p>
       </div>
       <div class="cv-logo-box"><img src="/assets/images/cv_logos/rwdc_logo.jpg" alt="Real World Design Challenge"></div>
     </div>
