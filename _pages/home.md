@@ -12,7 +12,7 @@ Hello, I'm Evan Lee. I'm from the East Bay (San Ramon) with roots in Taiwan 🇹
 
 I'm a sophomore at UC Berkeley studying Data Science (domain emphasis in Business & Industrial Analytics).
 
-I like building things and talking to the people who use them, so I'm headed toward Product Management in tech. Right now I'm recruiting for Summer 2027 PM/APM internships.
+I'd describe myself as a jack of all trades fueled by passion and excitement. I want to become a product manager, and I'm currently recruiting for Summer 2027 PM/APM internships.
 
 Outside of school I work out, play poker and video games, watch and play basketball, soccer, and football, and cook and eat new things. There's more on my [Fun](/fun/) page.
 
