@@ -181,7 +181,7 @@ A running record of everything that shaped my time at Berkeley, big and small.
         <span class="cv-badge research">Research</span>
         <p class="cv-company">UCSF Tech Lab</p>
         <p class="cv-role">Data Science Researcher</p>
-        <p class="cv-meta">Advised by Faris Raza · Mar 2026 – Present</p>
+        <p class="cv-meta">Advised by Faris Raza · Mar 2026 – Dec 2026</p>
         <p class="cv-desc">Data science research on AI-READI, a nearly 4 TB NIH dataset built for diabetes research.<br>It also covers eye scans, heart monitors, smartwatches, home air sensors, surveys, and more.</p>
       </div>
       <div class="cv-logo-box"><img src="/assets/images/cv_logos/ucsf_logo.jpg" alt="UCSF Tech Lab"></div>
