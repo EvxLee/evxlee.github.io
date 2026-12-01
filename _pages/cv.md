@@ -46,8 +46,8 @@ A running record of everything that shaped my time at Berkeley, big and small.
         <span class="cv-badge work">Internship</span>
         <p class="cv-company">Wing Assistant</p>
         <p class="cv-role">Product Management Intern</p>
-        <p class="cv-meta">Oct 2026 – Present</p>
-        <p class="cv-desc">Building Central AI, an AI receptionist for clinics.</p>
+        <p class="cv-meta">Oct 2026 – Dec 2026</p>
+        <p class="cv-desc">Built Central AI, an AI receptionist for clinics.</p>
       </div>
       <div class="cv-logo-box"><img src="/assets/images/cv_logos/wing_logo.png" alt="Wing Assistant"></div>
     </div>
@@ -73,8 +73,8 @@ A running record of everything that shaped my time at Berkeley, big and small.
         <span class="cv-badge work">Internship</span>
         <p class="cv-company">TokenWorks</p>
         <p class="cv-role">Product Management Intern</p>
-        <p class="cv-meta">Aug 2026 – Present</p>
-        <p class="cv-desc">Leading product on an AI autocorrect tool for scholars who work with scanned ancient texts.</p>
+        <p class="cv-meta">Aug 2026 – Dec 2026</p>
+        <p class="cv-desc">Led product on an AI autocorrect tool for scholars who work with scanned ancient texts.</p>
       </div>
       <div class="cv-logo-box"><img src="/assets/images/cv_logos/factgrid_cuneiform_logo.jpeg" alt="TokenWorks"></div>
     </div>
