@@ -241,7 +241,7 @@ A running record of everything that shaped my time at Berkeley, big and small.
     <div class="cv-item-body">
       <div class="cv-item-main">
         <span class="cv-badge comp">Competition</span>
-        <p class="cv-company">AgentX – AgentBeats Competition</p>
+        <p class="cv-company">AgentX AgentBeats Competition</p>
         <p class="cv-role">Berkeley RDI</p>
         <p class="cv-meta">Dec 2025 – Jan 2026</p>
         <p class="cv-desc">Placed 2nd in the Finance track with an AI agent that grades other AI agents on data matching.<br>I helped deploy and test it.</p>

@@ -435,6 +435,26 @@
 }
 
 .pj-ribbon--sm .pj-ribbon-icon { width: 16px; height: 16px; }
+
+/* Featured covers: the ribbon is a flush band along the cover's bottom edge,
+   and the art fills the space above it, so the ribbon never sits on the art. */
+.pj-card--featured .pj-cover { display: flex; flex-direction: column; }
+.pj-card--featured .pj-art {
+  flex: 1 1 0;
+  min-height: 0;
+  height: auto;
+  object-fit: cover;
+  object-position: center 4%;
+}
+.pj .pj-card--featured .pj-ribbon {
+  position: relative;
+  inset: auto;
+  flex: none;
+  margin: 0;
+  border-radius: 0;
+  border-width: 1px 0 0;
+  padding: 8px 14px;
+}
 .pj-ribbon--award .pj-ribbon-icon { stroke: #b07f12; }
 .pj-ribbon--paper .pj-ribbon-icon { stroke: #2a66a8; }
 
@@ -596,6 +616,7 @@
   .pj-art { height: auto; aspect-ratio: 16 / 9; }
   .pj .pj-ribbon { position: relative; inset: auto; margin: -10% 12px 12px; }
   .pj .pj-ribbon--sm { margin: -10% 10px 10px; }
+  .pj-card--featured .pj-art { flex: none; }
 }
 
 @media (prefers-reduced-motion: reduce) {
